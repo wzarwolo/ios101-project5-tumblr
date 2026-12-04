@@ -1,10 +1,6 @@
 # Project 5 - *Tumblr Feed*
 
-Submitted by: **Wannie Zarwolo**
-
 **Tumblr Feed** is an app that fetches photo posts from the Humans of New York Tumblr blog and shows them in a scrolling list, with each post's photo next to a short summary of its caption.
-
-Time spent: **[X]** hours spent in total
 
 ## Required Features
 
@@ -14,20 +10,10 @@ The following **required** functionality is completed:
 - [x] Each post uses a custom table view cell with the post's photo and summary
 - [x] Post data is fetched from the Tumblr API (Retrieve Published Posts endpoint)
 - [x] Photos are loaded into the cells with the Nuke / NukeExtensions library
-
-The following **optional** features are implemented:
-
-- [ ] Fetch posts from a different blog
 - [x] Pull to refresh the feed
-
-The following **additional** features are implemented:
-
 - [x] Rows size themselves to fit the summary (self-sizing cells with Auto Layout)
 - [x] Rounded, aspect-fill photos that are cleared on cell reuse, so an old photo never flashes in a recycled row
 
-## Video Walkthrough
-
-[PASTE YOUR LOOM / GIF LINK HERE]
 
 ## Notes
 
